@@ -1,0 +1,3 @@
+Hello from Grok!
+
+Successfully tested write permissions after proper GitHub App installation.
